@@ -86,7 +86,7 @@ The project includes an interactive application with features such as:
 
 ## 📁 Project Structure
 
-- `Car_Price_Prediction.ipynb` – Data preprocessing, feature engineering, model training, evaluation and visualizations.
+- `car_prediction.ipynb` – Data preprocessing, feature engineering, model training, evaluation and visualizations.
 - `car.py` – Interactive Streamlit application.
 - `model3.pkl` – Trained XGBoost model.
 - `columns3.pkl` – Model feature columns.
