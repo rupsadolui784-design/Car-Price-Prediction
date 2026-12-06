@@ -1,6 +1,6 @@
 # Car Price Prediction using XGBoost
 
-## Project Overview
+## 📌 Project Overview
 
 This project uses Machine Learning to predict the resale price of used cars based on various vehicle attributes.
 
@@ -91,13 +91,15 @@ The project includes an interactive application with features such as:
 - `model3.pkl` – Trained XGBoost model.
 - `columns3.pkl` – Model feature columns.
 - `requirements.txt` – Required Python libraries.
+- `.gitignore` – Specifies files and folders Git should ignore.
+- `car data.csv` – Dataset used for training and evaluating the model.
 
 ## ⚙️ How to Run
 
 ### 1. Clone the Repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_LINK
+git clone https://github.com/rupsadolui784-design/Car-Price-Prediction.git
 ```
 
 ### 2. Navigate to the Project Folder
