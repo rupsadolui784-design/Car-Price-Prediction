@@ -1,6 +1,6 @@
 # Car Price Prediction using XGBoost
 
-## 📌 Project Overview
+## Project Overview
 
 This project uses Machine Learning to predict the resale price of used cars based on various vehicle attributes.
 
@@ -8,7 +8,7 @@ It uses an **XGBoost Regressor** with feature engineering, brand categorization,
 
 The project also includes an interactive **Streamlit web application** that allows users to enter vehicle details and obtain estimated resale prices.
 
-## 🧠 Machine Learning Approach
+## Machine Learning Approach
 
 The model development process involves:
 
@@ -42,7 +42,7 @@ Instead of directly predicting the selling price, the model predicts the **Price
 
 The predicted ratio is multiplied by the present price to estimate the resale value.
 
-## 📊 Model Performance
+## Model Performance
 
 The model was evaluated using a train-test split (80:20) with `random_state=42`.
 
@@ -58,7 +58,7 @@ The model was evaluated using a train-test split (80:20) with `random_state=42`.
 
 *Evaluation results are from the current test split. Error metrics are measured in the target's price-ratio scale.*
 
-## 🌐 Streamlit Web Application
+## Streamlit Web Application
 
 The project includes an interactive application with features such as:
 
@@ -72,7 +72,7 @@ The project includes an interactive application with features such as:
 
 **Supported manufacturing years:** 2003–2018, matching the dataset's training range.
 
-## 🛠️ Technologies Used
+## Technologies Used
 
 - Python
 - Pandas
@@ -84,7 +84,7 @@ The project includes an interactive application with features such as:
 - Streamlit
 - Jupyter Notebook
 
-## 📁 Project Structure
+## Project Structure
 
 - `car_prediction.ipynb` – Data preprocessing, feature engineering, model training, evaluation and visualizations.
 - `car.py` – Interactive Streamlit application.
@@ -94,7 +94,7 @@ The project includes an interactive application with features such as:
 - `.gitignore` – Specifies files and folders Git should ignore.
 - `car data.csv` – Dataset used for training and evaluating the model.
 
-## ⚙️ How to Run
+## How to Run
 
 ### 1. Clone the Repository
 
@@ -124,7 +124,7 @@ streamlit run car.py
 
 Open the local URL displayed in your terminal.
 
-## 🚀 Future Improvements
+## Future Improvements
 
 - Improve model generalization.
 - Evaluate performance on additional used-car datasets.
